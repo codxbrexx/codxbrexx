@@ -86,7 +86,7 @@ Selected work from open source, hackathons, and independent development.
 | **Deep Study** | Study and learning platform. | Full-stack web application | 🔒 Private |
  
 
-**Explore the complete project gallery:** [mozammilali-portfolio.vercel.app/projects](https://mozammilali-portfolio.vercel.app/projects)
+**Explore the complete project gallery:** [mozammilali-portfolio.vercel.app/projects](https://mozammilali.web.app/projects)
 
 ---
 
