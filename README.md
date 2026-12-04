@@ -3,19 +3,19 @@
 
 ### Hi Folks, I'm Mozammil Ali
 
-### GSoC '26 Mentor @ MetaCall • Open Source Developer
+### Open Source Developer
 
 <sub>Building scalable backend systems • Distributed Systems • Rust • GenAI • Competitive Programming</sub>
 
 <br>
 
 <p>
-  <a href="https://mozammilali-portfolio.vercel.app">
+  <!-- <a href="https://mozammilali-portfolio.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/mozammilali">
+  </a> -->
+  <!-- <a href="https://linkedin.com/in/mozammilali">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
+  </a> -->
   <a href="mailto:mozammilali2018@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
   </a>
@@ -86,7 +86,7 @@ Selected work from open source, hackathons, and independent development.
 | **Deep Study** | Study and learning platform. | Full-stack web application | 🔒 Private |
  
 
-**Explore the complete project gallery:** [mozammilali-portfolio.vercel.app/projects](https://mozammilali.web.app/projects)
+
 
 ---
 
